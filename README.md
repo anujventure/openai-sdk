@@ -1,0 +1,2 @@
+- find key whether it is there command
+- echo $OPENAI_API_KEY
